@@ -26,6 +26,6 @@ do
     esac
   if [ ! -d dist-${ABI} ]
   then
-   ./build.sh -a ${ARCH}
+   ./build.sh -a ${ARCH} || exit $?
   fi
 done
